@@ -1,0 +1,5 @@
+[build]
+  command = "pip install -r engine/requirements.txt"
+
+[run]
+  command = "cd engine && uvicorn main:app --host 0.0.0.0 --port $PORT"
